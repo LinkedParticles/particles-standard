@@ -46,10 +46,16 @@
           "description": "Origin store's particle UUID — provenance / back-reference only, never the imported particle's identity."
         },
         "particleType": {
-          "enum": ["CLAIM", "REVIEW", "NARRATIVE", "ACTION", "ANNOTATION"]
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["CLAIM", "REVIEW", "NARRATIVE", "ACTION", "ANNOTATION"]
         },
         "assertionModality": {
-          "enum": ["FALSIFIABLE", "EVALUATIVE", "EXPERIENTIAL", "CONSTITUTIVE"]
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["FALSIFIABLE", "EVALUATIVE", "EXPERIENTIAL", "CONSTITUTIVE"]
         },
         "canonicalForm": {
           "enum": ["PROSE", "STRUCTURED"]
@@ -58,7 +64,10 @@
         "confidenceValue": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
         "calibrationSource": {
           "type": "string",
-          "description": "The confidence's calibration provenance (e.g. EXTRACTOR_DIRECT, AGENT_ASSERTED, CALIBRATED_BENCHMARK, HUMAN_REVIEW, DERIVED). Open string on the wire — the value set grows over time."
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["EXTRACTOR_DIRECT", "AGENT_ASSERTED", "CALIBRATED_BENCHMARK", "HUMAN_REVIEW", "DERIVED", "IMPORTED"],
+          "description": "The confidence's calibration provenance. Open string on the wire: x-open-enum lists the known members, and an importer restamps a value it does not know as IMPORTED (technical specification 6.1, 10.1)."
         },
         "uncertaintyNature": {
           "enum": ["ALEATORY", "EPISTEMIC"]
@@ -82,7 +91,10 @@
         "calibrationRef": { "type": "string" },
         "statusReason": {
           "type": "string",
-          "description": "Why the particle holds its status (e.g. CONFLICT_PENDING, TRUST_DEMOTED). Open string on the wire — the value set grows over time. An importer stores an admitted unit with no reason; a restore keeps it."
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["RETRACTED_DEPENDENCY", "CORPUS_ENTRY_MISSING", "TRUST_DEMOTED", "LOWER_TRUST_SOURCE", "SUPERSEDED_BY_REINDEX", "VALIDITY_EXPIRED", "CONFLICT_RESOLVED", "CONFLICT_PENDING", "EXPLICIT_RETRACTION", "SOURCE_RETRACTED", "EXPLICIT_SUPERSESSION", "DOCUMENT_SUPERSEDED", "SUPERSEDED_BY_UPDATE", "SUPERSEDED_BY_REANCHOR", "DUPLICATE_MERGED"],
+          "description": "Why the particle holds its status. Open string on the wire: x-open-enum lists the known members (technical specification 6.1). An importer stores an admitted unit with no reason; a restore keeps it, a reason it does not know included."
         },
         "uncertaintyKind": { "type": "string" },
         "validUntil": { "type": "string", "format": "date-time" },
@@ -230,7 +242,12 @@
       "additionalProperties": false,
       "required": ["termKind", "termValue"],
       "properties": {
-        "termKind": { "enum": ["URI", "TOKEN", "LITERAL"] },
+        "termKind": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["URI", "TOKEN", "LITERAL"]
+        },
         "termValue": { "type": "string" },
         "datatype": { "type": "string" },
         "language": { "type": "string" }

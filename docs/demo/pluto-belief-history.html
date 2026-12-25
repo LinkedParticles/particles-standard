@@ -11,7 +11,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="generator" content="particles export graph">
-<meta name="generated-at" content="2026-08-23T19:53:54+00:00">
+<meta name="generated-at" content="2026-11-27T01:36:57+00:00">
 <title>Particles graph — Pluto</title>
 <!-- Theme override, ahead of the stylesheet so a dark embed never flashes
      light. This artifact is usually embedded in a page that owns its own
@@ -44,6 +44,12 @@ window.particlesGraphTheme = (function () {
 <!-- Design tokens (design/tokens.css), inlined so the artifact stays
      self-contained. Every colour below is a --p-* token. -->
 <style>/*
+ * SPDX-FileCopyrightText: 2026 The Particles authors
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/*
  * Particles design tokens — the single source for colour, type, space, radius,
  * elevation and motion across the website (mkdocs), the web UI (clients/web-ui),
  * the graph exporter and every future surface. Consumers import this file and
@@ -383,10 +389,10 @@ var Xr=function(e){if(!(this instanceof Xr))return new Xr(e);this.id="Thenable/1
 <body>
 <header>
   <h1>Particles graph — Pluto</h1>
-  <div class="meta">7 subjects · 7 edges · 8 particles · subject 207c6284-b1bf-49ee-a7d6-02ba7c59199f neighbourhood (1 hop) · rendered 2026-08-23T19:53:54+00:00<label class="hist" id="hist-wrap" hidden>
+  <div class="meta">7 subjects · 7 edges · 8 particles · subject 2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7 neighbourhood (1 hop) · rendered 2026-11-27T01:36:57+00:00<label class="hist" id="hist-wrap" hidden>
     <input type="checkbox" id="hist-toggle" checked> show history (ghosts)</label></div>
   <div class="banner" id="banner"></div>
-  <div class="legend"><span><b>opacity</b> effective confidence (computed at render time — decay is literal fading)</span><span><b>solid / dashed / dotted</b> ACTIVE / SUPERSEDED ghost / PROVENANCE_STALE</span><span><b>☒</b> RETRACTED tombstone</span><span><b>⚠</b> contested — hover or open the panel for the fired bases</span><span><b>node size</b> particles on the subject + utility evidence</span><span><b>node shade</b> best-supported claim on that subject (display aggregate)</span><span><b>bold blue</b> retrieval hit (query scope)</span></div>
+  <div class="legend"><span><b>opacity</b> effective confidence of the edge&#x27;s best-supported particle (computed at render time; decay is literal fading)</span><span><b>edge width</b> how many particles link the two subjects (click the edge to list them)</span><span><b>solid / dashed / dotted</b> ACTIVE / SUPERSEDED ghost / PROVENANCE_STALE</span><span><b>☒</b> RETRACTED tombstone</span><span><b>⚠</b> contested — hover or open the panel for the fired bases</span><span><b>node size</b> particles on the subject + utility evidence</span><span><b>node shade</b> best-supported claim shown on that subject (display aggregate)</span><span><b>position</b> subjects that share particles sit together (grouped by shared particles)</span><span><b>bold blue</b> retrieval hit (query scope)</span></div>
 </header>
 <div id="wrap">
   <div id="cy"></div>
@@ -396,7 +402,7 @@ var Xr=function(e){if(!(this instanceof Xr))return new Xr(e);this.id="Thenable/1
     <div id="panel-body"></div>
   </aside>
 </div>
-<script type="application/json" id="graph-data">{"scope_type":"subject","scope_ref":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","as_of":null,"history":true,"nodes":[{"subject_id":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","label":"Pluto","subject_class":null,"hop":0,"max_effective_confidence":0.97,"utility_score":0.0,"contested":false,"cargo":["54ad68f7-f433-4a29-8e2f-6ba8e8346ac6"],"cargo_truncated":0},{"subject_id":"3759cabf-1484-4fb8-a19e-02f7d64398c9","label":"New Horizons","subject_class":null,"hop":1,"max_effective_confidence":0.97,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0},{"subject_id":"874b5e02-bedf-4c32-87ee-81146a0f37a1","label":"Clyde Tombaugh","subject_class":null,"hop":1,"max_effective_confidence":0.95,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0},{"subject_id":"c3d25b1a-3963-4b11-aef9-ae2953f16f58","label":"Solar System","subject_class":null,"hop":1,"max_effective_confidence":0.95,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0},{"subject_id":"c45229c6-4d3f-4831-ae90-5028eaf432e9","label":"International Astronomical Union","subject_class":null,"hop":1,"max_effective_confidence":0.93,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0},{"subject_id":"7aef98ad-5b06-4568-b2c0-2df13bf82d25","label":"Charon","subject_class":null,"hop":1,"max_effective_confidence":0.92,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0},{"subject_id":"27fc012a-ae63-4edc-9be8-fb9757e848a0","label":"Kuiper belt","subject_class":null,"hop":1,"max_effective_confidence":0.9,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0}],"edges":[{"particle_id":"b1aeb5e4-2f68-4ca8-b448-695968ef68bc","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"27fc012a-ae63-4edc-9be8-fb9757e848a0"},{"particle_id":"27d5c724-493b-4995-aeac-60dfdc2b0465","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"3759cabf-1484-4fb8-a19e-02f7d64398c9"},{"particle_id":"c70224a5-d9f1-483a-88a8-9cde692d6845","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"7aef98ad-5b06-4568-b2c0-2df13bf82d25"},{"particle_id":"02c34ee5-dad6-445c-8530-d2aba2d59609","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"874b5e02-bedf-4c32-87ee-81146a0f37a1"},{"particle_id":"6ee8f0f8-5348-4ac0-ad6e-292994bd5d1e","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"c3d25b1a-3963-4b11-aef9-ae2953f16f58"},{"particle_id":"7ab30dce-d0d4-4330-acf2-1a05d38135db","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"c3d25b1a-3963-4b11-aef9-ae2953f16f58"},{"particle_id":"50b152ef-fa12-4740-8ef2-63b70fcdc571","source":"207c6284-b1bf-49ee-a7d6-02ba7c59199f","target":"c45229c6-4d3f-4831-ae90-5028eaf432e9"}],"supersessions":[{"predecessor_id":"6ee8f0f8-5348-4ac0-ad6e-292994bd5d1e","successor_id":"7ab30dce-d0d4-4330-acf2-1a05d38135db"}],"particles":{"02c34ee5-dad6-445c-8530-d2aba2d59609":{"id":"02c34ee5-dad6-445c-8530-d2aba2d59609","content":"Pluto was discovered by Clyde Tombaugh in 1930.","status":"ACTIVE","status_reason":null,"confidence":0.95,"effective_confidence":0.95,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","874b5e02-bedf-4c32-87ee-81146a0f37a1"],"asserted_at":"1996-03-01T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"27d5c724-493b-4995-aeac-60dfdc2b0465":{"id":"27d5c724-493b-4995-aeac-60dfdc2b0465","content":"New Horizons made the first close flyby of Pluto on 2015-07-14.","status":"ACTIVE","status_reason":null,"confidence":0.97,"effective_confidence":0.97,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","3759cabf-1484-4fb8-a19e-02f7d64398c9"],"asserted_at":"2015-07-15T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"50b152ef-fa12-4740-8ef2-63b70fcdc571":{"id":"50b152ef-fa12-4740-8ef2-63b70fcdc571","content":"The IAU's 2006 planet definition requires a body to have cleared the neighbourhood around its orbit — the criterion Pluto does not meet.","status":"ACTIVE","status_reason":null,"confidence":0.93,"effective_confidence":0.93,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","c45229c6-4d3f-4831-ae90-5028eaf432e9"],"asserted_at":"2006-08-24T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"54ad68f7-f433-4a29-8e2f-6ba8e8346ac6":{"id":"54ad68f7-f433-4a29-8e2f-6ba8e8346ac6","content":"Pluto completes one orbit of the Sun every 248 Earth years.","status":"ACTIVE","status_reason":null,"confidence":0.88,"effective_confidence":0.88,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f"],"asserted_at":"2016-01-05T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"6ee8f0f8-5348-4ac0-ad6e-292994bd5d1e":{"id":"6ee8f0f8-5348-4ac0-ad6e-292994bd5d1e","content":"Pluto is the ninth planet of the Solar System.","status":"SUPERSEDED","status_reason":"EXPLICIT_SUPERSESSION","confidence":0.9,"effective_confidence":0.9,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","c3d25b1a-3963-4b11-aef9-ae2953f16f58"],"asserted_at":"1996-03-01T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":true,"as_of_note":null},"7ab30dce-d0d4-4330-acf2-1a05d38135db":{"id":"7ab30dce-d0d4-4330-acf2-1a05d38135db","content":"Pluto is a dwarf planet (IAU 2006 reclassification).","status":"ACTIVE","status_reason":null,"confidence":0.95,"effective_confidence":0.95,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","c3d25b1a-3963-4b11-aef9-ae2953f16f58"],"asserted_at":"2006-08-24T00:00:00","valid_until":null,"supersedes":"6ee8f0f8-5348-4ac0-ad6e-292994bd5d1e","contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"b1aeb5e4-2f68-4ca8-b448-695968ef68bc":{"id":"b1aeb5e4-2f68-4ca8-b448-695968ef68bc","content":"Pluto orbits the Sun within the Kuiper belt, beyond Neptune.","status":"ACTIVE","status_reason":null,"confidence":0.9,"effective_confidence":0.9,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","27fc012a-ae63-4edc-9be8-fb9757e848a0"],"asserted_at":"2016-01-05T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"c70224a5-d9f1-483a-88a8-9cde692d6845":{"id":"c70224a5-d9f1-483a-88a8-9cde692d6845","content":"Charon is the largest of Pluto's five known moons.","status":"ACTIVE","status_reason":null,"confidence":0.92,"effective_confidence":0.92,"subject_ids":["207c6284-b1bf-49ee-a7d6-02ba7c59199f","7aef98ad-5b06-4568-b2c0-2df13bf82d25"],"asserted_at":"2016-01-05T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null}},"census":{"scope":"subject 207c6284-b1bf-49ee-a7d6-02ba7c59199f neighbourhood (1 hop)","candidate_subjects":7,"rendered_subjects":7,"candidate_particles":8,"rendered_particles":8,"dropped_below_threshold":0,"excluded_undatable":0},"disclosures":[]}</script>
+<script type="application/json" id="graph-data">{"scope_type":"subject","scope_ref":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","as_of":null,"history":true,"nodes":[{"subject_id":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","label":"Pluto","subject_class":null,"hop":0,"max_effective_confidence":0.97,"utility_score":0.0,"contested":false,"cargo":["63099ecf-1ca3-4ab7-8438-863f65688dc1"],"cargo_truncated":0,"cluster":null,"provisional":null},{"subject_id":"0cda1143-efae-4fc4-9044-6b7596b9ea9e","label":"Charon","subject_class":null,"hop":1,"max_effective_confidence":0.92,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0,"cluster":null,"provisional":null},{"subject_id":"a13d916e-0047-4bf4-9aa8-b7ff0ac37537","label":"Kuiper belt","subject_class":null,"hop":1,"max_effective_confidence":0.9,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0,"cluster":null,"provisional":null},{"subject_id":"ace4324a-f560-446c-8b94-7b72fa43a031","label":"International Astronomical Union","subject_class":null,"hop":1,"max_effective_confidence":0.93,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0,"cluster":null,"provisional":null},{"subject_id":"c9d32aba-c2f9-4a17-802c-4a4ce650b9bd","label":"Clyde Tombaugh","subject_class":null,"hop":1,"max_effective_confidence":0.95,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0,"cluster":null,"provisional":null},{"subject_id":"e4ab1215-44d7-48d2-9473-e2ad8f3ff1a0","label":"New Horizons","subject_class":null,"hop":1,"max_effective_confidence":0.97,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0,"cluster":null,"provisional":null},{"subject_id":"e8096af1-d228-4e27-8be1-9c67468bb9ea","label":"Solar System","subject_class":null,"hop":1,"max_effective_confidence":0.95,"utility_score":0.0,"contested":false,"cargo":[],"cargo_truncated":0,"cluster":null,"provisional":null}],"edges":[{"particle_id":"0828593e-c500-4bb0-b0b0-aebff237aa2b","source":"0cda1143-efae-4fc4-9044-6b7596b9ea9e","target":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7"},{"particle_id":"d75fb976-d068-471f-8027-a75e2a4a9284","source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"a13d916e-0047-4bf4-9aa8-b7ff0ac37537"},{"particle_id":"0398061c-c6a2-4485-b2e9-902574ea1295","source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"ace4324a-f560-446c-8b94-7b72fa43a031"},{"particle_id":"36124820-73c0-40e7-931c-e94bd130019b","source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"c9d32aba-c2f9-4a17-802c-4a4ce650b9bd"},{"particle_id":"8868d3b8-da51-4c32-92e8-1e7f2b7f5753","source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"e4ab1215-44d7-48d2-9473-e2ad8f3ff1a0"},{"particle_id":"b30a9074-18be-42c8-b4bc-4a02606d1fb4","source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"e8096af1-d228-4e27-8be1-9c67468bb9ea"},{"particle_id":"e26449d3-9fb3-4628-b4fa-72c7472c57cb","source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"e8096af1-d228-4e27-8be1-9c67468bb9ea"}],"links":[{"source":"0cda1143-efae-4fc4-9044-6b7596b9ea9e","target":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","particle_count":1,"truncated":0},{"source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"a13d916e-0047-4bf4-9aa8-b7ff0ac37537","particle_count":1,"truncated":0},{"source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"ace4324a-f560-446c-8b94-7b72fa43a031","particle_count":1,"truncated":0},{"source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"c9d32aba-c2f9-4a17-802c-4a4ce650b9bd","particle_count":1,"truncated":0},{"source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"e4ab1215-44d7-48d2-9473-e2ad8f3ff1a0","particle_count":1,"truncated":0},{"source":"2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","target":"e8096af1-d228-4e27-8be1-9c67468bb9ea","particle_count":1,"truncated":0}],"supersessions":[{"predecessor_id":"e26449d3-9fb3-4628-b4fa-72c7472c57cb","successor_id":"b30a9074-18be-42c8-b4bc-4a02606d1fb4"}],"particles":{"0398061c-c6a2-4485-b2e9-902574ea1295":{"id":"0398061c-c6a2-4485-b2e9-902574ea1295","content":"The IAU's 2006 planet definition requires a body to have cleared the neighbourhood around its orbit — the criterion Pluto does not meet.","status":"ACTIVE","status_reason":null,"confidence":0.93,"effective_confidence":0.93,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","ace4324a-f560-446c-8b94-7b72fa43a031"],"asserted_at":"2006-08-24T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"0828593e-c500-4bb0-b0b0-aebff237aa2b":{"id":"0828593e-c500-4bb0-b0b0-aebff237aa2b","content":"Charon is the largest of Pluto's five known moons.","status":"ACTIVE","status_reason":null,"confidence":0.92,"effective_confidence":0.92,"subject_ids":["0cda1143-efae-4fc4-9044-6b7596b9ea9e","2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7"],"asserted_at":"2016-01-05T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"36124820-73c0-40e7-931c-e94bd130019b":{"id":"36124820-73c0-40e7-931c-e94bd130019b","content":"Pluto was discovered by Clyde Tombaugh in 1930.","status":"ACTIVE","status_reason":null,"confidence":0.95,"effective_confidence":0.95,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","c9d32aba-c2f9-4a17-802c-4a4ce650b9bd"],"asserted_at":"1996-03-01T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"63099ecf-1ca3-4ab7-8438-863f65688dc1":{"id":"63099ecf-1ca3-4ab7-8438-863f65688dc1","content":"Pluto completes one orbit of the Sun every 248 Earth years.","status":"ACTIVE","status_reason":null,"confidence":0.88,"effective_confidence":0.88,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7"],"asserted_at":"2016-01-05T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"8868d3b8-da51-4c32-92e8-1e7f2b7f5753":{"id":"8868d3b8-da51-4c32-92e8-1e7f2b7f5753","content":"New Horizons made the first close flyby of Pluto on 2015-07-14.","status":"ACTIVE","status_reason":null,"confidence":0.97,"effective_confidence":0.97,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","e4ab1215-44d7-48d2-9473-e2ad8f3ff1a0"],"asserted_at":"2015-07-15T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"b30a9074-18be-42c8-b4bc-4a02606d1fb4":{"id":"b30a9074-18be-42c8-b4bc-4a02606d1fb4","content":"Pluto is a dwarf planet (IAU 2006 reclassification).","status":"ACTIVE","status_reason":null,"confidence":0.95,"effective_confidence":0.95,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","e8096af1-d228-4e27-8be1-9c67468bb9ea"],"asserted_at":"2006-08-24T00:00:00","valid_until":null,"supersedes":"e26449d3-9fb3-4628-b4fa-72c7472c57cb","contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"d75fb976-d068-471f-8027-a75e2a4a9284":{"id":"d75fb976-d068-471f-8027-a75e2a4a9284","content":"Pluto orbits the Sun within the Kuiper belt, beyond Neptune.","status":"ACTIVE","status_reason":null,"confidence":0.9,"effective_confidence":0.9,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","a13d916e-0047-4bf4-9aa8-b7ff0ac37537"],"asserted_at":"2016-01-05T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":false,"as_of_note":null},"e26449d3-9fb3-4628-b4fa-72c7472c57cb":{"id":"e26449d3-9fb3-4628-b4fa-72c7472c57cb","content":"Pluto is the ninth planet of the Solar System.","status":"SUPERSEDED","status_reason":"EXPLICIT_SUPERSESSION","confidence":0.9,"effective_confidence":0.9,"subject_ids":["2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7","e8096af1-d228-4e27-8be1-9c67468bb9ea"],"asserted_at":"1996-03-01T00:00:00","valid_until":null,"supersedes":null,"contested":null,"utility_score":0.0,"source_uri":null,"retrieval_hit":false,"ghost":true,"as_of_note":null}},"census":{"scope":"subject 2ae9cf40-4a7d-41f0-8f4c-381f437ff9d7 neighbourhood (1 hop)","candidate_subjects":7,"rendered_subjects":7,"candidate_particles":8,"rendered_particles":8,"dropped_below_threshold":0,"excluded_undatable":0,"link_particles_omitted":0},"disclosures":[]}</script>
 <script>
 "use strict";
 const DATA = JSON.parse(document.getElementById("graph-data").textContent);
@@ -460,10 +466,66 @@ const massOf = {};
 for (const n of DATA.nodes) {
   massOf[n.subject_id] = (n.cargo || []).length + (n.cargo_truncated || 0);
 }
+// The engine's exact count per rendered pair: every particle on
+// the pair, including the ones the per-link cap left out of this render.
+function pairKey(a, b) { return a <= b ? a + "|" + b : b + "|" + a; }
+const linkOf = {};
+for (const link of (DATA.links || [])) {
+  linkOf[pairKey(link.source, link.target)] = link;
+  massOf[link.source] = (massOf[link.source] || 0) + link.particle_count;
+  massOf[link.target] = (massOf[link.target] || 0) + link.particle_count;
+}
+
+// One drawn line per subject pair and line kind, by the rule
+// the web UI uses (clients/web-ui/src/graphMarks.ts): history ghosts and
+// retrieval hits keep lines of their own, so the legend and the history
+// toggle hold for every line, and a line's other encodings are those of its
+// best-supported particle.
+function edgeKind(status) {
+  return (status === "SUPERSEDED" || status === "PROVENANCE_STALE" || status === "RETRACTED")
+    ? status : "CURRENT";
+}
+const bundles = [];
+const bundleAt = {};
 for (const e of DATA.edges) {
-  if (!P[e.particle_id]) continue;
-  massOf[e.source] = (massOf[e.source] || 0) + 1;
-  massOf[e.target] = (massOf[e.target] || 0) + 1;
+  const info = P[e.particle_id];
+  if (!info) continue;
+  const pair = pairKey(e.source, e.target);
+  const kind = edgeKind(info.status);
+  const key = [pair, kind, info.ghost ? 1 : 0, info.retrieval_hit ? 1 : 0].join("|");
+  let b = bundleAt[key];
+  if (!b) {
+    b = { source: e.source, target: e.target, pair: pair, kind: kind,
+          ghost: !!info.ghost, hit: !!info.retrieval_hit, ids: [], contested: false };
+    bundleAt[key] = b;
+    bundles.push(b);
+  }
+  if (b.ids.indexOf(e.particle_id) !== -1) continue;
+  b.ids.push(e.particle_id);
+  if (info.contested) b.contested = true;
+  if (!linkOf[pair] || info.ghost) {
+    massOf[e.source] = (massOf[e.source] || 0) + 1;
+    massOf[e.target] = (massOf[e.target] || 0) + 1;
+  }
+}
+// The particles the cap left out are current ones: they count on the pair's
+// current line, the one with the most members when a pair draws several kinds.
+const primaryOf = {};
+bundles.forEach(function (b, i) {
+  b.ids.sort(function (x, y) {
+    const d = P[y].effective_confidence - P[x].effective_confidence;
+    return d !== 0 ? d : (x < y ? -1 : x > y ? 1 : 0);
+  });
+  if (b.ghost) return;
+  const held = primaryOf[b.pair];
+  if (held === undefined || b.ids.length > bundles[held].ids.length) primaryOf[b.pair] = i;
+});
+bundles.forEach(function (b, i) {
+  const link = linkOf[b.pair];
+  b.standsFor = b.ids.length + (primaryOf[b.pair] === i && link ? (link.truncated || 0) : 0);
+});
+function bundleWidth(count) {
+  return Math.round(Math.min(10, 2 + 1.6 * Math.log2(Math.max(1, count))) * 10) / 10;
 }
 
 const elements = [];
@@ -475,16 +537,16 @@ for (const n of DATA.nodes) {
     border: n.hop === 0 ? 3 : 1.5,
   }});
 }
-DATA.edges.forEach((e, i) => {
-  const info = P[e.particle_id];
-  if (!info) return;
+bundles.forEach((b, i) => {
+  const info = P[b.ids[0]];
   elements.push({ group: "edges",
-    classes: (info.ghost ? "ghost " : "") + (info.retrieval_hit ? "hit" : ""),
+    classes: (b.ghost ? "ghost " : "") + (b.hit ? "hit" : ""),
     data: {
-      id: "e" + i, source: e.source, target: e.target, particleId: e.particle_id,
+      id: "e" + i, source: b.source, target: b.target, particleId: b.ids[0], bundle: i,
+      width: bundleWidth(b.standsFor) + (b.hit ? 1.5 : 0),
       opacity: Math.max(0.08, info.effective_confidence),
       lstyle: edgeStyleFor(info),
-      label: info.contested ? "⚠" : (info.status === "RETRACTED" ? "☒" : ""),
+      label: b.contested ? "⚠" : (b.kind === "RETRACTED" ? "☒" : ""),
     }});
 });
 
@@ -498,15 +560,14 @@ function styleSheet() {
         "border-color": C.nodeBorder,
     }},
     { selector: "edge", style: {
-        // Tight control-point step: a real store holds many parallel particles
-        // between one subject pair, and the default 40px step fans them into
-        // huge arcs that dominate the canvas.
-        "curve-style": "bezier", "control-point-step-size": 12,
-        "width": 2, "line-color": C.edge,
+        // A pair draws one line per line kind (the bundles above), so at most
+        // a few curves share a pair; the step keeps them close together.
+        "curve-style": "bezier", "control-point-step-size": 16,
+        "width": "data(width)", "line-color": C.edge,
         "opacity": "data(opacity)", "line-style": "data(lstyle)",
         "label": "data(label)", "font-size": 12, "color": C.edgeLabel,
     }},
-    { selector: "edge.hit", style: { "line-color": C.hit, "width": 3.5 } },
+    { selector: "edge.hit", style: { "line-color": C.hit } },
     { selector: "edge.ghost", style: { "line-color": C.edgeGhost } },
     { selector: ".hidden", style: { "display": "none" } },
   ];
@@ -647,6 +708,28 @@ function showParticle(pid) {
   panelBody.replaceChildren(el("h2", "", "Particle " + pid.slice(0, 8)), particleRow(pid));
 }
 
+// A pair joined by several particles opens the list of them, best supported
+// first. The engine renders a few per pair of neighbours and counts them all.
+const PAIR_CAP = 50;
+function nameOf(sid) {
+  const n = DATA.nodes.find(function (x) { return x.subject_id === sid; });
+  return n ? n.label : sid;
+}
+function showPair(b) {
+  panelSubject = null;
+  openPanel();
+  panelBody.replaceChildren(el("h2", "", nameOf(b.source) + " ↔ " + nameOf(b.target)));
+  panelBody.appendChild(el("div", "sub", b.standsFor + " " +
+    (b.ghost ? "retired particles" : "particles") + " link these two subjects"));
+  const listed = b.ids.slice(0, PAIR_CAP);
+  for (const pid of listed) panelBody.appendChild(particleRow(pid));
+  if (b.standsFor > listed.length) {
+    panelBody.appendChild(el("div", "sub", "Showing the " + listed.length +
+      " best supported of " + b.standsFor +
+      ". Export either subject as the anchor to list them all."));
+  }
+}
+
 function showSubject(sid) {
   const n = DATA.nodes.find(function (x) { return x.subject_id === sid; });
   if (!n) return;
@@ -743,7 +826,11 @@ if (window.ResizeObserver) {
 }
 
 cy.on("tap", "node", function (ev) { showSubject(ev.target.id()); });
-cy.on("tap", "edge", function (ev) { showParticle(ev.target.data("particleId")); });
+cy.on("tap", "edge", function (ev) {
+  const b = bundles[ev.target.data("bundle")];
+  if (b && b.standsFor > 1) showPair(b);
+  else showParticle(ev.target.data("particleId"));
+});
 cy.on("tap", function (ev) {
   if (ev.target === cy) { closePanel(); }
 });
