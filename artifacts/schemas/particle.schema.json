@@ -54,8 +54,9 @@
     },
     "status_reason": {
       "type": ["string", "null"],
-      "enum": [
-        null,
+      "pattern": "^[A-Z][A-Z0-9_]*$",
+      "maxLength": 64,
+      "x-open-enum": [
         "RETRACTED_DEPENDENCY",
         "CORPUS_ENTRY_MISSING",
         "TRUST_DEMOTED",
@@ -72,7 +73,7 @@
         "SUPERSEDED_BY_REANCHOR",
         "DUPLICATE_MERGED"
       ],
-      "description": "Cause of the current non-ACTIVE status"
+      "description": "Cause of the current non-ACTIVE status. Open enum (technical specification 6.1): x-open-enum lists the known members, and a reader that meets another token reads it as matching no named reason, on each rule's cautious side"
     },
     "schema_version": {
       "type": "string",
@@ -81,13 +82,17 @@
     },
     "particle_type": {
       "type": "string",
-      "enum": ["CLAIM", "REVIEW", "NARRATIVE", "ACTION", "ANNOTATION"],
+      "pattern": "^[A-Z][A-Z0-9_]*$",
+      "maxLength": 64,
+      "x-open-enum": ["CLAIM", "REVIEW", "NARRATIVE", "ACTION", "ANNOTATION"],
       "default": "CLAIM",
       "description": "Extension A: CLAIM (default); REVIEW for human review annotation records (§9.6); NARRATIVE for prose-level structural connective tissue over claims; ACTION and ANNOTATION are reserved"
     },
     "assertion_modality": {
       "type": "string",
-      "enum": ["FALSIFIABLE", "EVALUATIVE", "EXPERIENTIAL", "CONSTITUTIVE"],
+      "pattern": "^[A-Z][A-Z0-9_]*$",
+      "maxLength": 64,
+      "x-open-enum": ["FALSIFIABLE", "EVALUATIVE", "EXPERIENTIAL", "CONSTITUTIVE"],
       "default": "FALSIFIABLE",
       "description": "Extension A: truth-aptness axis. FALSIFIABLE (default) is observer-independent and truth-apt; EVALUATIVE (value/preference), EXPERIENTIAL (first-person inner state), and CONSTITUTIVE (a rule a document establishes) are not. The engine applies truth-semantics (§6.6 contradiction, L-SEM-01, L-IDX-01) only to FALSIFIABLE particles. Orthogonal to the document-scope axis."
     },
@@ -198,7 +203,9 @@
       "properties": {
         "kind": {
           "type": "string",
-          "enum": ["URI", "TOKEN", "LITERAL"],
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["URI", "TOKEN", "LITERAL"],
           "description": "URI — an absolute IRI or a CURIE in a published context prefix. TOKEN — an unresolved lexical name for an entity or relation; the export layer mints a local-namespace IRI for it. LITERAL — a lexical value; legal in object position only."
         },
         "value": {
@@ -294,7 +301,10 @@
         },
         "calibration_source": {
           "type": "string",
-          "enum": ["EXTRACTOR_DIRECT", "AGENT_ASSERTED", "CALIBRATED_BENCHMARK", "HUMAN_REVIEW", "DERIVED", "IMPORTED"]
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "maxLength": 64,
+          "x-open-enum": ["EXTRACTOR_DIRECT", "AGENT_ASSERTED", "CALIBRATED_BENCHMARK", "HUMAN_REVIEW", "DERIVED", "IMPORTED"],
+          "description": "Open enum (technical specification 6.1): a reader that meets a token outside x-open-enum reads it as EXTRACTOR_DIRECT where calibration earns credit, and as protected where it guards a claim"
         },
         "calibration_method": {
           "type": ["string", "null"],

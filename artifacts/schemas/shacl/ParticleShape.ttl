@@ -77,39 +77,66 @@ particles:ParticleShape
         sh:message "status must be one of: ACTIVE, SUPERSEDED, RETRACTED, PROVENANCE_STALE, INCONSISTENCY." ;
     ] ;
 
-    # statusReason — optional; cause of the current non-ACTIVE status.
-    # Enum mirrors particles/core/status.py StatusReason exactly (F2.2).
+    # statusReason — optional; cause of the current non-ACTIVE status. An
+    # open enum (technical specification 6.1): any upper-case token is valid,
+    # and a value outside the known members (which mirror
+    # particles/core/status.py StatusReason, F2.2) is a warning only.
     sh:property [
         sh:path particles:statusReason ;
         sh:maxCount 1 ;
         sh:datatype xsd:string ;
+        sh:pattern "^[A-Z][A-Z0-9_]*$" ;
+        sh:maxLength 64 ;
+        sh:message "status_reason, when present, must be an upper-case token." ;
+    ] ;
+    sh:property [
+        sh:path particles:statusReason ;
         sh:in ( "RETRACTED_DEPENDENCY" "CORPUS_ENTRY_MISSING" "TRUST_DEMOTED"
                 "LOWER_TRUST_SOURCE" "SUPERSEDED_BY_REINDEX" "VALIDITY_EXPIRED"
                 "CONFLICT_RESOLVED" "CONFLICT_PENDING" "EXPLICIT_RETRACTION"
                 "SOURCE_RETRACTED" "EXPLICIT_SUPERSESSION" "DOCUMENT_SUPERSEDED"
                 "SUPERSEDED_BY_UPDATE" "SUPERSEDED_BY_REANCHOR" "DUPLICATE_MERGED" ) ;
-        sh:message "status_reason, when present, must be one of the fifteen StatusReason values." ;
+        sh:severity sh:Warning ;
+        sh:message "status_reason is not a member this shape knows (open enum; a newer writer's reason; warning only)." ;
     ] ;
 
     # particleType — optional; CLAIM default, REVIEW for review annotation
     # records (§9.6), NARRATIVE for prose-level connective tissue over claims,
     # ACTION / ANNOTATION reserved.
+    # An open enum (technical specification 6.1): a type outside the known
+    # members is a warning only.
     sh:property [
         sh:path particles:particleType ;
         sh:maxCount 1 ;
         sh:datatype xsd:string ;
+        sh:pattern "^[A-Z][A-Z0-9_]*$" ;
+        sh:maxLength 64 ;
+        sh:message "particle_type, when present, must be an upper-case token." ;
+    ] ;
+    sh:property [
+        sh:path particles:particleType ;
         sh:in ( "CLAIM" "REVIEW" "NARRATIVE" "ACTION" "ANNOTATION" ) ;
-        sh:message "particle_type, when present, must be CLAIM, REVIEW, NARRATIVE, ACTION, or ANNOTATION." ;
+        sh:severity sh:Warning ;
+        sh:message "particle_type is not CLAIM, REVIEW, NARRATIVE, ACTION, or ANNOTATION (open enum; warning only)." ;
     ] ;
 
     # assertionModality — optional truth-aptness axis; FALSIFIABLE
     # default. Only FALSIFIABLE particles are truth-arbitrated by the engine.
+    # An open enum (technical specification 6.1): an unknown modality is a
+    # warning only, and a reader treats it as not adjudicable.
     sh:property [
         sh:path particles:assertionModality ;
         sh:maxCount 1 ;
         sh:datatype xsd:string ;
+        sh:pattern "^[A-Z][A-Z0-9_]*$" ;
+        sh:maxLength 64 ;
+        sh:message "assertion_modality, when present, must be an upper-case token." ;
+    ] ;
+    sh:property [
+        sh:path particles:assertionModality ;
         sh:in ( "FALSIFIABLE" "EVALUATIVE" "EXPERIENTIAL" "CONSTITUTIVE" ) ;
-        sh:message "assertion_modality, when present, must be FALSIFIABLE, EVALUATIVE, EXPERIENTIAL, or CONSTITUTIVE." ;
+        sh:severity sh:Warning ;
+        sh:message "assertion_modality is not FALSIFIABLE, EVALUATIVE, EXPERIENTIAL, or CONSTITUTIVE (open enum; warning only)." ;
     ] ;
 
     # validKind — optional reading of the world-time pair: EVENT is
@@ -358,13 +385,22 @@ particles:ClaimTermShape
     a sh:NodeShape ;
     sh:description "Normative shape for one term of a structured claim." ;
 
+    # An open enum (technical specification 6.1): an unknown kind is a
+    # warning only, and a reader treats the annotation as absent.
     sh:property [
         sh:path particles:termKind ;
         sh:minCount 1 ;
         sh:maxCount 1 ;
         sh:datatype xsd:string ;
+        sh:pattern "^[A-Z][A-Z0-9_]*$" ;
+        sh:maxLength 64 ;
+        sh:message "ClaimTerm.kind must be an upper-case token." ;
+    ] ;
+    sh:property [
+        sh:path particles:termKind ;
         sh:in ( "URI" "TOKEN" "LITERAL" ) ;
-        sh:message "ClaimTerm.kind must be URI, TOKEN, or LITERAL." ;
+        sh:severity sh:Warning ;
+        sh:message "ClaimTerm.kind is not URI, TOKEN, or LITERAL (open enum; warning only)." ;
     ] ;
 
     sh:property [
